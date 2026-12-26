@@ -1,0 +1,27 @@
+name: safepdf
+description: Safe PDF Unlock - 100% Offline PDF Password Remover
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  file_picker: ^10.1.0
+  path_provider: ^2.1.2
+  share_plus: ^10.0.0
+  shared_preferences: ^2.3.2
+  crypto: ^3.0.5
+  in_app_purchase: ^3.2.0
+  syncfusion_flutter_pdf: ^27.1.48
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "imagel.jpg"
+flutter:
+  uses-material-design: true
